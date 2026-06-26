@@ -1,0 +1,385 @@
+transcription,intent
+allo Quel temps fait-il aujourd'hui maintenant,weather
+excuse-moi Je veux demander de l'assistance,ask_help
+assistant Appelle les secours rapidement,emergency
+bonjour Rappelle-moi mon rendez-vous chez le médecin maintenant,appointment
+allo Téléphone à mon proche aidant,call_family
+bonjour Rappelle-moi mon rendez-vous chez le médecin merci,appointment
+excuse-moi J'ai beaucoup de difficulté à respirer rapidement,emergency
+bonjour Je me sens seul rapidement,comfort
+Je suis perdu,ask_help
+Il faut me rappeler mes comprimés aujourd'hui,medication_reminder
+assistant Quand est mon prochain rendez-vous maintenant,appointment
+allo Peux-tu m'aider rapidement,ask_help
+bonjour Appelle ma fille s'il te plaît aujourd'hui,call_family
+s'il te plaît J'aimerais appeler ma famille rapidement,call_family
+excuse-moi Je veux vérifier mon calendrier maintenant,appointment
+assistant Aide-moi à ne pas oublier mon médicament si possible,medication_reminder
+s'il te plaît Est-ce qu'il va pleuvoir maintenant,weather
+Quel temps fait-il aujourd'hui,weather
+Tiens-moi compagnie rapidement,comfort
+excuse-moi Appelle les secours rapidement,emergency
+bonjour Je ne sais pas quoi faire merci,ask_help
+assistant Je suis triste aujourd'hui aujourd'hui,comfort
+s'il te plaît Aide-moi à ne pas oublier mon médicament maintenant,medication_reminder
+allo J'ai besoin d'aide maintenant,ask_help
+bonjour Note mon rendez-vous demain maintenant,appointment
+excuse-moi Dois-je prendre un manteau aujourd'hui,weather
+J'ai besoin d'aide merci,ask_help
+Est-ce que j'ai une visite médicale,appointment
+Je ne peux pas me relever si possible,emergency
+bonjour Est-ce l'heure de me lever,daily_activity
+Je ne sais pas quoi faire maintenant,ask_help
+allo J'ai mal à la poitrine,emergency
+allo J'ai besoin d'être rassuré si possible,comfort
+Est-ce l'heure de me lever aujourd'hui,daily_activity
+Rappelle-moi de prendre mon médicament rapidement,medication_reminder
+allo Rappelle-moi de prendre mon médicament aujourd'hui,medication_reminder
+bonjour Rappel pour mes médicaments du soir si possible,medication_reminder
+assistant Je suis triste aujourd'hui aujourd'hui,comfort
+assistant Je suis triste aujourd'hui aujourd'hui,comfort
+bonjour Rappelle-moi de manger merci,daily_activity
+allo Aide-moi s'il te plaît merci,ask_help
+s'il te plaît Je dois prendre mon traitement à quelle heure,medication_reminder
+allo Rappelle-moi de manger maintenant,daily_activity
+Peux-tu appeler mon petit-fils,call_family
+Aide-moi à ne pas oublier mon médicament aujourd'hui,medication_reminder
+allo Dois-je prendre un manteau rapidement,weather
+allo Aide-moi à ne pas oublier mon médicament maintenant,medication_reminder
+excuse-moi Il faut me rappeler mes comprimés maintenant,medication_reminder
+Y aura-t-il de la neige maintenant,weather
+excuse-moi Il faut me rappeler mes comprimés,medication_reminder
+allo Est-ce que j'ai pris mes pilules ce matin merci,medication_reminder
+Rappelle-moi d'arroser les plantes aujourd'hui,daily_activity
+bonjour Quelle est la météo maintenant,weather
+excuse-moi C'est une urgence maintenant,emergency
+s'il te plaît J'ai besoin d'aide merci,ask_help
+excuse-moi Je me sens seul maintenant,comfort
+allo Je suis tombé,emergency
+bonjour Est-ce qu'il va pleuvoir aujourd'hui,weather
+s'il te plaît Peux-tu appeler mon petit-fils rapidement,call_family
+J'ai besoin d'aide maintenant,ask_help
+bonjour Quelle est la météo maintenant,weather
+allo Rappelle-moi d'arroser les plantes merci,daily_activity
+s'il te plaît J'aimerais appeler ma famille aujourd'hui,call_family
+bonjour Rappelle-moi de boire de l'eau si possible,daily_activity
+bonjour Rappelle-moi mon rendez-vous chez le médecin,appointment
+bonjour Peux-tu m'aider maintenant,ask_help
+bonjour Quelle est la météo rapidement,weather
+excuse-moi Téléphone à mon proche aidant si possible,call_family
+assistant Dois-je prendre un manteau si possible,weather
+excuse-moi Rappelle-moi de prendre mon médicament,medication_reminder
+assistant Rappelle-moi d'arroser les plantes,daily_activity
+bonjour Je suis tombé maintenant,emergency
+excuse-moi Je veux vérifier mon calendrier aujourd'hui,appointment
+Est-ce l'heure de me lever merci,daily_activity
+excuse-moi Tiens-moi compagnie,comfort
+Contacte ma soeur rapidement,call_family
+s'il te plaît Parle-moi un peu maintenant,comfort
+assistant Tiens-moi compagnie merci,comfort
+excuse-moi Quand est mon prochain rendez-vous si possible,appointment
+Tiens-moi compagnie maintenant,comfort
+allo Aide-moi avec ma routine du matin aujourd'hui,daily_activity
+J'ai besoin d'être rassuré aujourd'hui,comfort
+bonjour Rappelle-moi de boire de l'eau aujourd'hui,daily_activity
+bonjour Peux-tu m'aider rapidement,ask_help
+s'il te plaît Je veux parler à mon fils merci,call_family
+excuse-moi J'aimerais appeler ma famille si possible,call_family
+assistant Je suis triste aujourd'hui aujourd'hui,comfort
+excuse-moi Quelle est la météo si possible,weather
+assistant Je dois prendre mon traitement à quelle heure,medication_reminder
+bonjour Rappelle-moi d'arroser les plantes merci,daily_activity
+assistant Je suis tombé merci,emergency
+bonjour Parle-moi un peu merci,comfort
+allo Peux-tu appeler mon petit-fils aujourd'hui,call_family
+assistant Je veux parler à mon fils rapidement,call_family
+Je dois prendre mon traitement à quelle heure,medication_reminder
+allo Je me sens seul aujourd'hui,comfort
+bonjour Ai-je un rendez-vous aujourd'hui rapidement,appointment
+Je ne sais pas quoi faire si possible,ask_help
+assistant J'ai besoin d'aide,ask_help
+allo Je veux vérifier mon calendrier maintenant,appointment
+s'il te plaît Rappelle-moi de prendre mon médicament merci,medication_reminder
+Dois-je prendre un manteau,weather
+allo Aide-moi s'il te plaît merci,ask_help
+J'aimerais appeler ma famille rapidement,call_family
+allo Est-ce l'heure de me lever merci,daily_activity
+assistant Fait-il froid dehors maintenant,weather
+excuse-moi Note mon rendez-vous demain rapidement,appointment
+allo Je dois faire ma marche rapidement,daily_activity
+s'il te plaît Je dois faire ma marche merci,daily_activity
+assistant Tiens-moi compagnie merci,comfort
+bonjour Téléphone à mon proche aidant si possible,call_family
+allo Ai-je un rendez-vous aujourd'hui rapidement,appointment
+allo Je veux vérifier mon calendrier maintenant,appointment
+C'est une urgence,emergency
+bonjour Raconte-moi quelque chose de gentil aujourd'hui,comfort
+assistant Raconte-moi quelque chose de gentil aujourd'hui,comfort
+Je ne peux pas me relever aujourd'hui,emergency
+bonjour Peux-tu appeler mon petit-fils si possible,call_family
+bonjour Quel temps fait-il aujourd'hui maintenant,weather
+Il faut me rappeler mes comprimés rapidement,medication_reminder
+allo Appelle ma fille s'il te plaît merci,call_family
+allo Téléphone à mon proche aidant,call_family
+bonjour Y aura-t-il de la neige,weather
+allo Téléphone à mon proche aidant merci,call_family
+excuse-moi Je veux demander de l'assistance rapidement,ask_help
+allo Je suis perdu merci,ask_help
+Je veux parler à mon fils merci,call_family
+s'il te plaît J'ai beaucoup de difficulté à respirer maintenant,emergency
+allo C'est une urgence rapidement,emergency
+excuse-moi Rappel pour mes médicaments du soir maintenant,medication_reminder
+excuse-moi Rappelle-moi de manger,daily_activity
+excuse-moi J'ai besoin d'être rassuré aujourd'hui,comfort
+Il faut me rappeler mes comprimés merci,medication_reminder
+s'il te plaît Peux-tu appeler mon petit-fils merci,call_family
+bonjour J'ai beaucoup de difficulté à respirer rapidement,emergency
+assistant Ai-je un rendez-vous aujourd'hui,appointment
+allo Quel temps fait-il aujourd'hui merci,weather
+allo Je suis triste aujourd'hui rapidement,comfort
+excuse-moi Appelle ma fille s'il te plaît rapidement,call_family
+Je me sens seul rapidement,comfort
+bonjour Appelle les secours,emergency
+s'il te plaît Quel temps fait-il aujourd'hui,weather
+assistant Je ne sais pas quoi faire,ask_help
+Est-ce qu'il va pleuvoir rapidement,weather
+bonjour Contacte ma soeur rapidement,call_family
+s'il te plaît Rappelle-moi mon rendez-vous chez le médecin merci,appointment
+Est-ce que j'ai une visite médicale aujourd'hui,appointment
+assistant Rappelle-moi d'arroser les plantes merci,daily_activity
+excuse-moi Est-ce qu'il va pleuvoir si possible,weather
+allo C'est une urgence si possible,emergency
+allo Peux-tu m'aider merci,ask_help
+excuse-moi Rappelle-moi de prendre mon médicament,medication_reminder
+bonjour J'ai mal à la poitrine aujourd'hui,emergency
+assistant Je dois prendre mon traitement à quelle heure maintenant,medication_reminder
+excuse-moi Fait-il froid dehors rapidement,weather
+assistant Je dois faire ma marche aujourd'hui,daily_activity
+allo Aide-moi avec ma routine du matin si possible,daily_activity
+bonjour Rappel pour mes médicaments du soir maintenant,medication_reminder
+s'il te plaît J'ai besoin d'être rassuré rapidement,comfort
+allo Peux-tu appeler mon petit-fils aujourd'hui,call_family
+allo Raconte-moi quelque chose de gentil si possible,comfort
+assistant Appelle les secours maintenant,emergency
+Appelle ma fille s'il te plaît merci,call_family
+Dois-je prendre un manteau maintenant,weather
+excuse-moi Quand est mon prochain rendez-vous merci,appointment
+J'ai besoin d'être rassuré aujourd'hui,comfort
+Aide-moi avec ma routine du matin aujourd'hui,daily_activity
+bonjour Je suis tombé merci,emergency
+assistant Est-ce l'heure de me lever si possible,daily_activity
+assistant Peux-tu m'aider merci,ask_help
+Y aura-t-il de la neige maintenant,weather
+assistant Contacte ma soeur si possible,call_family
+s'il te plaît Est-ce que j'ai une visite médicale rapidement,appointment
+assistant Je ne sais pas quoi faire si possible,ask_help
+assistant Je veux vérifier mon calendrier,appointment
+bonjour Je suis perdu aujourd'hui,ask_help
+allo Je veux parler à mon fils rapidement,call_family
+J'ai mal à la poitrine merci,emergency
+bonjour Y aura-t-il de la neige aujourd'hui,weather
+bonjour J'ai mal à la poitrine aujourd'hui,emergency
+assistant Peux-tu m'aider si possible,ask_help
+s'il te plaît Je dois faire ma marche aujourd'hui,daily_activity
+excuse-moi Aide-moi avec ma routine du matin si possible,daily_activity
+bonjour Je veux parler à mon fils rapidement,call_family
+bonjour Aide-moi avec ma routine du matin aujourd'hui,daily_activity
+s'il te plaît Dois-je prendre un manteau merci,weather
+Je suis tombé merci,emergency
+excuse-moi Je veux vérifier mon calendrier maintenant,appointment
+s'il te plaît Je me sens seul merci,comfort
+Est-ce qu'il va pleuvoir merci,weather
+allo C'est une urgence,emergency
+assistant Appelle les secours maintenant,emergency
+bonjour Je suis tombé aujourd'hui,emergency
+bonjour Je dois prendre mon traitement à quelle heure rapidement,medication_reminder
+Quelle est la météo,weather
+bonjour Raconte-moi quelque chose de gentil maintenant,comfort
+assistant Je dois prendre mon traitement à quelle heure si possible,medication_reminder
+Aide-moi à ne pas oublier mon médicament si possible,medication_reminder
+s'il te plaît Est-ce qu'il va pleuvoir si possible,weather
+s'il te plaît Raconte-moi quelque chose de gentil aujourd'hui,comfort
+assistant Quand est mon prochain rendez-vous rapidement,appointment
+s'il te plaît Ai-je un rendez-vous aujourd'hui aujourd'hui,appointment
+excuse-moi J'aimerais appeler ma famille maintenant,call_family
+excuse-moi Je ne sais pas quoi faire maintenant,ask_help
+assistant Raconte-moi quelque chose de gentil si possible,comfort
+allo Aide-moi s'il te plaît merci,ask_help
+s'il te plaît Quand est mon prochain rendez-vous,appointment
+allo Je suis tombé aujourd'hui,emergency
+s'il te plaît Rappelle-moi de manger si possible,daily_activity
+allo J'ai besoin d'être rassuré si possible,comfort
+excuse-moi Je dois faire ma marche merci,daily_activity
+excuse-moi Je me sens seul merci,comfort
+excuse-moi Appelle les secours si possible,emergency
+excuse-moi Fait-il froid dehors aujourd'hui,weather
+excuse-moi Je ne peux pas me relever merci,emergency
+assistant Contacte ma soeur si possible,call_family
+excuse-moi Je veux vérifier mon calendrier,appointment
+s'il te plaît Parle-moi un peu merci,comfort
+allo Est-ce que j'ai pris mes pilules ce matin,medication_reminder
+assistant J'ai besoin d'être rassuré merci,comfort
+allo Il faut me rappeler mes comprimés merci,medication_reminder
+excuse-moi Je veux demander de l'assistance aujourd'hui,ask_help
+s'il te plaît Je veux vérifier mon calendrier aujourd'hui,appointment
+bonjour Rappelle-moi de prendre mon médicament merci,medication_reminder
+assistant Contacte ma soeur si possible,call_family
+allo Rappel pour mes médicaments du soir rapidement,medication_reminder
+allo Téléphone à mon proche aidant merci,call_family
+assistant Parle-moi un peu rapidement,comfort
+Contacte ma soeur aujourd'hui,call_family
+Quand est mon prochain rendez-vous,appointment
+s'il te plaît Quelle est la météo si possible,weather
+allo Aide-moi à ne pas oublier mon médicament maintenant,medication_reminder
+bonjour Contacte ma soeur rapidement,call_family
+J'ai mal à la poitrine rapidement,emergency
+assistant Je suis perdu merci,ask_help
+assistant Rappelle-moi de boire de l'eau si possible,daily_activity
+s'il te plaît Est-ce que j'ai une visite médicale aujourd'hui,appointment
+assistant Est-ce l'heure de me lever rapidement,daily_activity
+assistant Peux-tu appeler mon petit-fils,call_family
+Rappelle-moi de manger merci,daily_activity
+excuse-moi Rappelle-moi d'arroser les plantes si possible,daily_activity
+s'il te plaît Parle-moi un peu si possible,comfort
+s'il te plaît Note mon rendez-vous demain,appointment
+allo Est-ce que j'ai une visite médicale si possible,appointment
+allo Quand est mon prochain rendez-vous maintenant,appointment
+allo Quel temps fait-il aujourd'hui si possible,weather
+excuse-moi Note mon rendez-vous demain aujourd'hui,appointment
+excuse-moi Rappelle-moi de manger merci,daily_activity
+assistant J'ai beaucoup de difficulté à respirer merci,emergency
+excuse-moi Rappelle-moi de boire de l'eau rapidement,daily_activity
+excuse-moi J'aimerais appeler ma famille,call_family
+assistant Appelle ma fille s'il te plaît maintenant,call_family
+excuse-moi J'ai beaucoup de difficulté à respirer si possible,emergency
+s'il te plaît Aide-moi à ne pas oublier mon médicament rapidement,medication_reminder
+excuse-moi Je veux parler à mon fils aujourd'hui,call_family
+s'il te plaît Je suis perdu rapidement,ask_help
+allo Est-ce que j'ai une visite médicale maintenant,appointment
+bonjour Parle-moi un peu rapidement,comfort
+allo Y aura-t-il de la neige si possible,weather
+allo Je ne peux pas me relever merci,emergency
+allo C'est une urgence,emergency
+s'il te plaît Fait-il froid dehors si possible,weather
+bonjour Je ne peux pas me relever,emergency
+Raconte-moi quelque chose de gentil maintenant,comfort
+s'il te plaît Je suis triste aujourd'hui si possible,comfort
+assistant J'ai mal à la poitrine aujourd'hui,emergency
+assistant Je dois faire ma marche si possible,daily_activity
+allo Est-ce qu'il va pleuvoir maintenant,weather
+assistant Je ne sais pas quoi faire rapidement,ask_help
+Je suis tombé aujourd'hui,emergency
+excuse-moi Rappel pour mes médicaments du soir merci,medication_reminder
+Est-ce que j'ai pris mes pilules ce matin,medication_reminder
+Dois-je prendre un manteau rapidement,weather
+Rappelle-moi mon rendez-vous chez le médecin aujourd'hui,appointment
+bonjour Ai-je un rendez-vous aujourd'hui merci,appointment
+excuse-moi Note mon rendez-vous demain rapidement,appointment
+assistant Est-ce l'heure de me lever aujourd'hui,daily_activity
+excuse-moi Quelle est la météo,weather
+excuse-moi Aide-moi s'il te plaît rapidement,ask_help
+excuse-moi Rappel pour mes médicaments du soir rapidement,medication_reminder
+assistant J'ai besoin d'aide,ask_help
+s'il te plaît Est-ce que j'ai une visite médicale merci,appointment
+excuse-moi Rappelle-moi de prendre mon médicament rapidement,medication_reminder
+excuse-moi Je veux demander de l'assistance,ask_help
+excuse-moi Je veux demander de l'assistance maintenant,ask_help
+excuse-moi Rappelle-moi d'arroser les plantes,daily_activity
+allo Je suis perdu aujourd'hui,ask_help
+allo Je ne peux pas me relever si possible,emergency
+allo Peux-tu m'aider si possible,ask_help
+bonjour Rappelle-moi mon rendez-vous chez le médecin rapidement,appointment
+bonjour Téléphone à mon proche aidant maintenant,call_family
+bonjour Appelle les secours maintenant,emergency
+assistant Rappelle-moi mon rendez-vous chez le médecin maintenant,appointment
+excuse-moi Est-ce que j'ai pris mes pilules ce matin si possible,medication_reminder
+allo C'est une urgence aujourd'hui,emergency
+s'il te plaît Tiens-moi compagnie maintenant,comfort
+excuse-moi Rappelle-moi de boire de l'eau aujourd'hui,daily_activity
+bonjour Y aura-t-il de la neige rapidement,weather
+allo Aide-moi avec ma routine du matin aujourd'hui,daily_activity
+bonjour Dois-je prendre un manteau si possible,weather
+bonjour Tiens-moi compagnie aujourd'hui,comfort
+excuse-moi Rappel pour mes médicaments du soir,medication_reminder
+Aide-moi s'il te plaît,ask_help
+assistant Appelle les secours merci,emergency
+s'il te plaît Je veux demander de l'assistance aujourd'hui,ask_help
+assistant Je me sens seul aujourd'hui,comfort
+bonjour Fait-il froid dehors rapidement,weather
+Je suis triste aujourd'hui merci,comfort
+excuse-moi Ai-je un rendez-vous aujourd'hui rapidement,appointment
+Note mon rendez-vous demain si possible,appointment
+assistant Je veux demander de l'assistance aujourd'hui,ask_help
+allo Est-ce que j'ai une visite médicale aujourd'hui,appointment
+excuse-moi Téléphone à mon proche aidant maintenant,call_family
+Fait-il froid dehors maintenant,weather
+excuse-moi Raconte-moi quelque chose de gentil rapidement,comfort
+s'il te plaît Y aura-t-il de la neige maintenant,weather
+allo J'ai beaucoup de difficulté à respirer si possible,emergency
+s'il te plaît Fait-il froid dehors,weather
+Appelle ma fille s'il te plaît maintenant,call_family
+Rappelle-moi mon rendez-vous chez le médecin aujourd'hui,appointment
+assistant Tiens-moi compagnie maintenant,comfort
+allo Rappelle-moi de prendre mon médicament,medication_reminder
+bonjour C'est une urgence,emergency
+s'il te plaît Quand est mon prochain rendez-vous maintenant,appointment
+excuse-moi J'ai besoin d'être rassuré merci,comfort
+bonjour J'ai beaucoup de difficulté à respirer maintenant,emergency
+Fait-il froid dehors,weather
+allo Note mon rendez-vous demain merci,appointment
+allo Je ne peux pas me relever,emergency
+bonjour Je dois prendre mon traitement à quelle heure maintenant,medication_reminder
+allo Rappelle-moi de boire de l'eau merci,daily_activity
+assistant Je veux parler à mon fils merci,call_family
+excuse-moi Rappelle-moi de manger rapidement,daily_activity
+J'ai mal à la poitrine merci,emergency
+excuse-moi Appelle ma fille s'il te plaît maintenant,call_family
+Aide-moi s'il te plaît merci,ask_help
+bonjour Rappelle-moi d'arroser les plantes rapidement,daily_activity
+allo Je dois faire ma marche aujourd'hui,daily_activity
+s'il te plaît Il faut me rappeler mes comprimés aujourd'hui,medication_reminder
+allo J'ai besoin d'aide,ask_help
+allo Est-ce qu'il va pleuvoir rapidement,weather
+s'il te plaît Quel temps fait-il aujourd'hui aujourd'hui,weather
+allo Rappelle-moi de boire de l'eau maintenant,daily_activity
+Parle-moi un peu merci,comfort
+excuse-moi Est-ce que j'ai pris mes pilules ce matin rapidement,medication_reminder
+Je dois faire ma marche maintenant,daily_activity
+assistant Appelle ma fille s'il te plaît maintenant,call_family
+assistant J'ai mal à la poitrine,emergency
+s'il te plaît J'aimerais appeler ma famille,call_family
+Je suis triste aujourd'hui si possible,comfort
+bonjour Parle-moi un peu,comfort
+excuse-moi Rappelle-moi de manger maintenant,daily_activity
+bonjour J'aimerais appeler ma famille aujourd'hui,call_family
+excuse-moi J'ai beaucoup de difficulté à respirer maintenant,emergency
+excuse-moi Je suis perdu si possible,ask_help
+bonjour Y aura-t-il de la neige rapidement,weather
+excuse-moi Peux-tu m'aider merci,ask_help
+excuse-moi Rappelle-moi de boire de l'eau maintenant,daily_activity
+s'il te plaît Je veux parler à mon fils merci,call_family
+s'il te plaît Je me sens seul aujourd'hui,comfort
+bonjour Ai-je un rendez-vous aujourd'hui merci,appointment
+allo Peux-tu appeler mon petit-fils si possible,call_family
+Aide-moi s'il te plaît,ask_help
+s'il te plaît Contacte ma soeur si possible,call_family
+excuse-moi Est-ce l'heure de me lever rapidement,daily_activity
+bonjour Est-ce que j'ai pris mes pilules ce matin si possible,medication_reminder
+J'ai besoin d'aide rapidement,ask_help
+s'il te plaît Aide-moi s'il te plaît,ask_help
+assistant Est-ce que j'ai pris mes pilules ce matin merci,medication_reminder
+s'il te plaît Je dois prendre mon traitement à quelle heure merci,medication_reminder
+allo Aide-moi avec ma routine du matin rapidement,daily_activity
+bonjour Il faut me rappeler mes comprimés maintenant,medication_reminder
+s'il te plaît Aide-moi avec ma routine du matin aujourd'hui,daily_activity
+excuse-moi Je ne sais pas quoi faire maintenant,ask_help
+assistant Je ne peux pas me relever,emergency
+Aide-moi à ne pas oublier mon médicament rapidement,medication_reminder
+allo Note mon rendez-vous demain rapidement,appointment
+Est-ce que j'ai pris mes pilules ce matin merci,medication_reminder
+allo Ai-je un rendez-vous aujourd'hui aujourd'hui,appointment
+s'il te plaît Rappel pour mes médicaments du soir merci,medication_reminder
+assistant Je suis perdu merci,ask_help
+s'il te plaît Quelle est la météo merci,weather
+Je veux demander de l'assistance aujourd'hui,ask_help
+Quel temps fait-il aujourd'hui aujourd'hui,weather
